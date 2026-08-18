@@ -262,6 +262,14 @@
 
     <script>
         // ======== PAGES manifest (same as before) ========
+        const stm_oj = {
+            slug:'theory-learning',
+            title:'STMGSS Online Judge',
+            description:'Online Judge',
+            type:'external',
+            url:'https://stm-judge.duckdns.org/'
+        };
+        
         const theory_practice = {
             slug:'theory-learning',
             title:'理論學習',
@@ -489,6 +497,7 @@
             <h4>而 HKOI (香港電腦奧林匹克競賽) 就係全港中學最大型嘅競技編程比賽,你就當係中學電腦學界啦!如果考得好仲可以參加港隊選拔賽,成為港隊,去世界各地比賽!</h4>
             `,
             children:[
+                stm_oj,
                 theory_practice,
                 basic_practice,
                 contest_practice,
@@ -513,6 +522,7 @@
 
         const PAGES = [
             home,
+            stm_oj,
             theory_practice,
             basic_practice,
             contest_practice,
